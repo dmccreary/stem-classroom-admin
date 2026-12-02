@@ -32,6 +32,8 @@ nav:
   - Prompts:
     - Introduction: prompts/index.md
     - Glossary: prompts/glossary.md
+  - Appendices:
+    - Monitor Comparison: appendices/monitor-comparison.md
   - Glossary: glossary.md
   - How We Built This Site: how-we-built-this-site.md
   - References: references.md
@@ -42,6 +44,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo.png
@@ -64,6 +68,8 @@ theme:
 plugins:
   - search
 #  - social
+hooks:
+  - hooks/mkdocs_serve_warning.py
 markdown_extensions:
   - admonition
   - md_in_html

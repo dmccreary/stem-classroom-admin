@@ -1,3 +1,7 @@
+---
+image: img/cover.png
+---
+
 # STEM Classroom Administration with AI
 
 Welcome to the STEM Coding Classroom Administration with AI website!
